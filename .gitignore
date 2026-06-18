@@ -1,0 +1,10 @@
+# Pasta de cache/import do Godot 4 — não vai pro repositório.
+.godot/
+
+# Builds exportados
+/build/
+*.tmp
+
+# SO
+Thumbs.db
+.DS_Store
